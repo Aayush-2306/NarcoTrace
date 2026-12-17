@@ -5,7 +5,7 @@
 ---
 ## Collaborators
 
-- [Aayush Meghal](https://github.com/Assassin2306)  
+- [Aayush Meghal](https://github.com/Aayush-2306)  
 - [Atharva Dhavale](https://github.com/Atharva-Dhavale)  
 - [Harshvardhan Bhosale](https://github.com/Harshbhosale05)  
 - [Sarish Sonawane](https://github.com/Sarish05)  
